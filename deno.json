@@ -1,0 +1,17 @@
+{
+  "unstable": [
+    "detect-cjs",
+    "node-globals",
+    "unsafe-proto",
+    "sloppy-imports"
+  ],
+  "desktop": {
+    "app": {
+      "name": "TorrentHelper",
+      "identifier": "com.example.torrenthelper",
+      "icons": {
+        "windows": "./icon.ico"
+      }
+    }
+  }
+}
